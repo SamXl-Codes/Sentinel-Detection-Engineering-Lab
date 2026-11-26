@@ -1,0 +1,11 @@
+// SENT-001 | Entra failed sign-in burst | ATT&CK T1110
+// Requires Entra ID SigninLogs connector in a Sentinel/Log Analytics workspace.
+let threshold = 5;
+SigninLogs
+| where TimeGenerated >= ago(1h)
+| where tostring(ResultType) != "0"
+| where isnotempty(IPAddress)
+| summarize Failures=count(), TargetAccounts=dcount(UserPrincipalName), Accounts=make_set(UserPrincipalName, 10)
+    by IPAddress, bin(TimeGenerated, 15m)
+| where Failures >= threshold
+| project TimeGenerated, IPAddress, Failures, TargetAccounts, Accounts

@@ -1,0 +1,11 @@
+// SENT-006 | Multi-port network probing | ATT&CK T1046
+// Requires firewall/security events normalized to the CommonSecurityLog table.
+let threshold = 15;
+CommonSecurityLog
+| where TimeGenerated >= ago(1h)
+| where isnotempty(SourceIP) and isnotempty(DestinationIP)
+| where toint(DestinationPort) between (1 .. 65535)
+| summarize DistinctPorts=dcount(DestinationPort), PortExamples=make_set(DestinationPort, 20)
+    by SourceIP, DestinationIP, bin(TimeGenerated, 10m)
+| where DistinctPorts >= threshold
+| project TimeGenerated, SourceIP, DestinationIP, DistinctPorts, PortExamples

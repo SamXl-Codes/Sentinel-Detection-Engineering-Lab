@@ -1,0 +1,31 @@
+{"AppDisplayName": "Synthetic mail app", "IPAddress": "198.51.100.10", "ResultType": "50126", "UserPrincipalName": "labuser0@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:00:00Z"}
+{"AppDisplayName": "Synthetic mail app", "IPAddress": "198.51.100.10", "ResultType": "50126", "UserPrincipalName": "labuser1@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:01:00Z"}
+{"AppDisplayName": "Synthetic mail app", "IPAddress": "198.51.100.10", "ResultType": "50126", "UserPrincipalName": "labuser0@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:02:00Z"}
+{"AppDisplayName": "Synthetic mail app", "IPAddress": "198.51.100.10", "ResultType": "50126", "UserPrincipalName": "labuser1@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:03:00Z"}
+{"AppDisplayName": "Synthetic mail app", "IPAddress": "198.51.100.10", "ResultType": "50126", "UserPrincipalName": "labuser0@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:04:00Z"}
+{"Account": "LAB\\testuser", "Computer": "LAB-WIN11", "EventID": 4625, "IpAddress": "192.0.2.42", "table": "SecurityEvent", "ts": "2026-11-20T09:00:00Z"}
+{"Account": "LAB\\testuser", "Computer": "LAB-WIN11", "EventID": 4625, "IpAddress": "192.0.2.42", "table": "SecurityEvent", "ts": "2026-11-20T09:01:00Z"}
+{"Account": "LAB\\testuser", "Computer": "LAB-WIN11", "EventID": 4625, "IpAddress": "192.0.2.42", "table": "SecurityEvent", "ts": "2026-11-20T09:02:00Z"}
+{"Account": "LAB\\testuser", "Computer": "LAB-WIN11", "EventID": 4625, "IpAddress": "192.0.2.42", "table": "SecurityEvent", "ts": "2026-11-20T09:03:00Z"}
+{"Account": "LAB\\testuser", "Computer": "LAB-WIN11", "EventID": 4625, "IpAddress": "192.0.2.42", "table": "SecurityEvent", "ts": "2026-11-20T09:04:00Z"}
+{"DeviceName": "LAB-WIN11", "FileName": "powershell.exe", "ProcessCommandLine": "powershell.exe -EncodedCommand <test-placeholder>", "table": "DeviceProcessEvents", "ts": "2026-11-20T09:05:00Z"}
+{"InitiatedBy": "test-lab-admin", "OperationName": "Add member to role", "Result": "success", "table": "AuditLogs", "ts": "2026-11-20T09:06:00Z"}
+{"ActionType": "RegistryValueSet", "DeviceName": "LAB-WIN11", "RegistryKey": "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\ExampleDemo", "table": "DeviceRegistryEvents", "ts": "2026-11-20T09:07:00Z"}
+{"DeviceName": "LAB-WIN11", "FileName": "powershell.exe", "ProcessCommandLine": "powershell.exe -NoProfile Get-Date", "table": "DeviceProcessEvents", "ts": "2026-11-20T09:08:00Z"}
+{"IPAddress": "203.0.113.10", "ResultType": "0", "UserPrincipalName": "test@example.invalid", "table": "SigninLogs", "ts": "2026-11-20T09:09:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8000, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:00:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8001, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:01:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8002, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:02:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8003, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:03:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8004, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:04:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8005, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:05:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8006, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:06:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8007, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:07:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8008, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:00:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8009, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:01:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8010, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:02:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8011, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:03:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8012, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:04:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8013, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:05:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8014, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:06:00Z"}
+{"DestinationIP": "192.0.2.10", "DestinationPort": 8015, "DeviceAction": "blocked", "SourceIP": "198.51.100.99", "table": "CommonSecurityLog", "ts": "2026-11-20T09:07:00Z"}

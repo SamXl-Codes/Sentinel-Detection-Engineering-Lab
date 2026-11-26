@@ -1,0 +1,7 @@
+// SENT-004 | Cloud role membership addition | ATT&CK T1098
+// Requires Entra AuditLogs connector.
+AuditLogs
+| where TimeGenerated >= ago(24h)
+| where OperationName has "Add member to role"
+| where Result =~ "success"
+| project TimeGenerated, OperationName, Result, InitiatedBy, TargetResources, CorrelationId

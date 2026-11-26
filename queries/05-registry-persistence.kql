@@ -1,0 +1,7 @@
+// SENT-005 | Run key persistence modification | ATT&CK T1547.001
+// Microsoft Defender XDR Advanced Hunting schema (DeviceRegistryEvents).
+DeviceRegistryEvents
+| where Timestamp >= ago(24h)
+| where ActionType in~ ("RegistryValueSet", "RegistryKeyCreated")
+| where RegistryKey has @"\Software\Microsoft\Windows\CurrentVersion\Run"
+| project Timestamp, DeviceName, ActionType, RegistryKey, RegistryValueName, InitiatingProcessFileName

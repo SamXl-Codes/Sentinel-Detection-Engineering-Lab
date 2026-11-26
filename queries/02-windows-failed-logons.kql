@@ -1,0 +1,11 @@
+// SENT-002 | Windows failed logon burst | ATT&CK T1110
+// Requires Windows SecurityEvent table; not available until onboarded.
+let threshold = 5;
+SecurityEvent
+| where TimeGenerated >= ago(1h)
+| where EventID == 4625
+| where isnotempty(IpAddress) and IpAddress != "-"
+| summarize FailedLogons=count(), Accounts=make_set(Account, 10)
+    by IpAddress, Computer, bin(TimeGenerated, 15m)
+| where FailedLogons >= threshold
+| project TimeGenerated, IpAddress, Computer, FailedLogons, Accounts

@@ -1,0 +1,8 @@
+// SENT-003 | Encoded PowerShell launch | ATT&CK T1059.001
+// Microsoft Defender XDR Advanced Hunting schema (DeviceProcessEvents),
+// not guaranteed to be a Sentinel Log Analytics workspace table.
+DeviceProcessEvents
+| where Timestamp >= ago(24h)
+| where FileName in~ ("powershell.exe", "pwsh.exe")
+| where ProcessCommandLine matches regex @"(?i)(^|\s)[-/](enc|encodedcommand)\b"
+| project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName
